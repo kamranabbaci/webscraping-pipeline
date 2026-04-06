@@ -1,14 +1,26 @@
 # Web Scraping & API Data Pipeline
 
-## Overview
-Built a scalable pipeline that scrapes web data and combines it with API data, then stores it in PostgreSQL.
+## 📌 Overview
+This project is an automated data pipeline that scrapes data from websites and combines it with API data, then stores it in PostgreSQL.
 
-## Features
-- Web scraping using BeautifulSoup
-- API integration
-- Data transformation with Pandas
+## ⚙️ Tech Stack
+- Python
+- Pandas
+- PostgreSQL
+- BeautifulSoup
+- REST APIs
+
+## 🚀 Features
+- Web scraping from multiple pages
+- API data integration
+- Data transformation and cleaning
 - Database storage
-- Automation-ready architecture
+- Automation-ready pipeline
 
-## Tech Stack
-Python, Pandas, PostgreSQL, Requests, BeautifulSoup
+## ▶️ How to Run
+1. Install dependencies
+2. Run:
+   python scripts/main.py
+
+## 📊 Output
+Structured data stored in PostgreSQL database
